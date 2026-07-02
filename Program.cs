@@ -13,6 +13,8 @@ namespace upr
             
             Car.MyCars = ReadWrite.ReadCars();
             Display.Menu();
+
+            //promeni koito pravq za ...
         }
     }
 }
